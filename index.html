@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>A Surprise For You 🎉</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;1,9..40,300&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- COVER SCREEN -->
+  <div class="cover" id="cover">
+    <div class="cover-noise"></div>
+    <div class="cover-content">
+      <p class="cover-tag">Hey, you've got a message ✉️</p>
+      <h1 class="cover-title">Something<br/><em>BIG</em><br/>just happened.</h1>
+      <p class="cover-sub">Your friend has news. Are you ready?</p>
+      <button class="reveal-btn" id="revealBtn">
+        <span>Tap to Find Out</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+    <div class="cover-speed-lines" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <!-- REVEAL SCREEN -->
+  <div class="reveal" id="reveal">
+    <div class="reveal-bg-glow"></div>
+
+    <header class="reveal-header">
+      <span class="badge">🚗 New Arrival</span>
+    </header>
+
+    <section class="hero">
+      <div class="hero-text">
+        <p class="hero-eyebrow">Guess what…</p>
+        <h2 class="hero-title">I Got<br/>A New<br/><span class="accent">Car!</span></h2>
+        <p class="hero-body">Yes, you read that right. I finally did it — I drove off the lot and I haven't stopped smiling since. This one's for real!</p>
+      </div>
+
+      <div class="car-stage">
+        <div class="car-glow-ring"></div>
+        <div class="car-emoji-wrap">
+          <div class="car-emoji" id="carEmoji">🚗</div>
+        </div>
+        <div class="car-shadow"></div>
+        <div class="confetti-burst" id="confetti" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="details">
+      <div class="detail-card" style="--delay: 0s">
+        <div class="detail-icon">🏁</div>
+        <h3>Brand New</h3>
+        <p>Straight from the showroom, zero km on the clock.</p>
+      </div>
+      <div class="detail-card" style="--delay: 0.1s">
+        <div class="detail-icon">⚡</div>
+        <h3>Powerful</h3>
+        <p>Smooth ride, great engine — built for the open road.</p>
+      </div>
+      <div class="detail-card" style="--delay: 0.2s">
+        <div class="detail-icon">🎵</div>
+        <h3>Premium Sound</h3>
+        <p>Road trips will never be the same again.</p>
+      </div>
+    </section>
+
+    <section class="closing">
+      <p class="closing-text">We are <strong>definitely</strong> taking this out soon. 🤙</p>
+      <div class="closing-emojis">🎉 🚀 🔑</div>
+    </section>
+
+    <div class="road-strip" aria-hidden="true">
+      <div class="road-dash"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
